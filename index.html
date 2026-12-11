@@ -447,7 +447,7 @@ const KNAMES = { a: 'Michal', b: 'Lili' };
       const o=k==='michal'?'lili':'michal';
       const win=num(r.michal)&&num(r.lili)&&r[k]>r[o];
       const cell=el('div','kcell');
-      cell.append(el('div','kn',n+(win?' 🏆':'')),el('div','ksv'+(win?' win':''),num(r[k])?r[k].toLocaleString():'–'),el('div','kd',num(r[k])?f0(r[k]*10)+' m':''));
+      cell.append(el('div','kn',n+(win?(k==='michal'?' 🏆':' 👑'):'')),el('div','ksv'+(win?' win':''),num(r[k])?r[k].toLocaleString():'–'),el('div','kd',num(r[k])?f0(r[k]*10)+' m':''));
       sc.append(cell)});
     c.append(sc);
     if(r.note)c.append(el('div','note',r.note));
